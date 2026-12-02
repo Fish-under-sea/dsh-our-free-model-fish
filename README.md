@@ -1,21 +1,23 @@
 <div align="center">
-  <img src="icon.svg" alt="Our Free Model — DeepSeek Harness 免费模型插件" width="120">
+
+<img src="icon.svg" alt="Our Free Model — DeepSeek Harness 免费模型插件" width="120">
 
 # dsh-our-free-model-fish
 
-**简体中文** | [English](README_EN.md)
+**简体中文** · [English](README.en.md)
 
-  <img alt="许可证" src="https://img.shields.io/badge/license-MIT-263146?style=flat-square">
-  <a href="https://github.com/Ebony-Vinyl/dsh-our-free-model"><img alt="上游项目：Ebony-Vinyl/dsh-our-free-model 的社区改版" src="https://img.shields.io/badge/fork%20of-Ebony--Vinyl%2Fdsh--our--free--model-6b4b9e?style=flat-square"></a>
-  <img alt="零依赖" src="https://img.shields.io/badge/dependencies-zero-4b6fff?style=flat-square">
-  <img alt="无构建步骤" src="https://img.shields.io/badge/build%20step-none-7da1de?style=flat-square">
-  <img alt="适配内核" src="https://img.shields.io/badge/dsh-0.1.5--0.1.7--rc.2-2f6f4f?style=flat-square">
-  <img alt="状态" src="https://img.shields.io/badge/status-beta-f0a441?style=flat-square">
-  <br>
-  <a href="https://trendshift.io/repositories/261203"><img alt="GITHUB TRENDING 第 1 名，日榜仓库" src="docs/images/trendshift-daily-laurel-gold.svg" width="250" height="55"></a>
-  <a href="https://trendshift.io/repositories/261203"><img alt="GITHUB TRENDING 第 2 名，周榜仓库" src="docs/images/trendshift-weekly-laurel-purple.svg" width="250" height="55"></a>
+![Status](https://img.shields.io/badge/Status-Archived%20%7C%20%E5%B7%B2%E5%BD%92%E6%A1%A3-6e7681?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-263146?style=flat-square)
+[![Fork](https://img.shields.io/badge/Fork%20of-Ebony--Vinyl%2Fdsh--our--free--model-6b4b9e?style=flat-square)](https://github.com/Ebony-Vinyl/dsh-our-free-model)
+![Dependencies](https://img.shields.io/badge/Dependencies-zero-4b6fff?style=flat-square)
+![DSH](https://img.shields.io/badge/DSH-0.1.5--0.1.7--rc.2-2f6f4f?style=flat-square)
+
+**DSH 插件（dsh-our-free-model Fork）：汇聚免费渠道模型与本地网关，新增隐藏分组开关与按面积计价**
 
 </div>
+
+> [!WARNING]
+> **维护状态：已归档（Archived）** — 本项目已停止维护并设为只读归档，代码与文档仅作历史参考。核心主力项目请见 [Fish-under-sea 主页](https://github.com/Fish-under-sea)。
 
 > **这是上游项目的社区改版，不是原创项目。** 本仓库 fork 自
 > [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)：代码、界面、

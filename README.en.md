@@ -1,21 +1,23 @@
 <div align="center">
-  <img src="icon.svg" alt="Our Free Model — free model provider plugin for DeepSeek Harness" width="120">
+
+<img src="icon.svg" alt="Our Free Model — free model provider plugin for DeepSeek Harness" width="120">
 
 # dsh-our-free-model-fish
 
-[简体中文](README.md) | **English**
+[简体中文](README.md) · **English**
 
-  <img alt="license" src="https://img.shields.io/badge/license-MIT-263146?style=flat-square">
-  <a href="https://github.com/Ebony-Vinyl/dsh-our-free-model"><img alt="community fork of Ebony-Vinyl/dsh-our-free-model" src="https://img.shields.io/badge/fork%20of-Ebony--Vinyl%2Fdsh--our--free--model-6b4b9e?style=flat-square"></a>
-  <img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-zero-4b6fff?style=flat-square">
-  <img alt="build step" src="https://img.shields.io/badge/build%20step-none-7da1de?style=flat-square">
-  <img alt="dsh kernels" src="https://img.shields.io/badge/dsh-0.1.5--0.1.7--rc.2-2f6f4f?style=flat-square">
-  <img alt="status" src="https://img.shields.io/badge/status-beta-f0a441?style=flat-square">
-  <br>
-  <a href="https://trendshift.io/repositories/261203"><img alt="GITHUB TRENDING #1, Repository Of The Day" src="docs/images/trendshift-daily-laurel-gold.svg" width="250" height="55"></a>
-  <a href="https://trendshift.io/repositories/261203"><img alt="GITHUB TRENDING #2, Repository Of The Week" src="docs/images/trendshift-weekly-laurel-purple.svg" width="250" height="55"></a>
+![Status](https://img.shields.io/badge/Status-Archived%20%7C%20%E5%B7%B2%E5%BD%92%E6%A1%A3-6e7681?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-263146?style=flat-square)
+[![Fork](https://img.shields.io/badge/Fork%20of-Ebony--Vinyl%2Fdsh--our--free--model-6b4b9e?style=flat-square)](https://github.com/Ebony-Vinyl/dsh-our-free-model)
+![Dependencies](https://img.shields.io/badge/Dependencies-zero-4b6fff?style=flat-square)
+![DSH](https://img.shields.io/badge/DSH-0.1.5--0.1.7--rc.2-2f6f4f?style=flat-square)
+
+**DSH plugin (fork of dsh-our-free-model): aggregates free-channel models with a local gateway, adding a channel-group visibility toggle and area-based image pricing**
 
 </div>
+
+> [!WARNING]
+> **Maintenance Status: Archived** — This repository is archived and read-only for historical reference. For flagship projects, visit [Fish-under-sea](https://github.com/Fish-under-sea).
 
 > **This is a community fork of an existing project, not an original work.** This
 > repository forks [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model):
